@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let str = "456"
+        let convert1 = parseInt(str)
+        console.log(convert1);
+        console.log(typeof convert1);
+        let convert2 = +str
+        console.log(convert2);  
+        console.log(typeof convert2);
+
+
+        let num = 789;
+        let convertstr1 = String(num)
+        console.log(convertstr1);
+
+        console.log(typeof convertstr1);
+        
+
+        let convertstr2 = num.toString()
+        console.log(convertstr2);
+        console.log(typeof convertstr2);
+
+        console.log("Q3:");
+        console.log("50" + 10);// because + can add with number and concantation with string
+        console.log("50" - 10);// minus operator is a arithmetic operator.it always do minus also with string 
+        
+
+        console.log(Boolean(0));
+        console.log("0 is a falsy value");
+               
+        console.log(Boolean("hello")); 
+        console.log("Non-empty string is truthy");
+        
+        console.log(Boolean(""));      
+        console.log("Empty string is falsy");
+        
+        console.log(Boolean(42));
+        
+        console.log("any non-zero number is truthy");
+
+
+        let userInput;
+
+        userInput = 0
+        if(userInput){
+            console.log("Truthy");
+        }else{
+            console.log("Falsy");
+        }
+
+        userInput = "SkillTopper"
+        if(userInput){
+            console.log("Truthy");
+            
+        }else{
+            console.log("Falsy");
+            
+        }
+
+        userInput = null
+        if(userInput){
+            console.log("Truthy");
+            
+        }else{
+            console.log("Falsy");
+            
+        }
+
+
+
+
+
+    let string = "100.75"
+
+    let num1 = Number(string);
+    console.log(num1);
+    console.log(typeof num1);
+    
+        
+    let num2 = parseInt(string);
+    console.log(num2);
+    console.log(typeof num2);
+
+    console.log(num1 === num2);
+    
+
+    console.log("True + 5 == true5 because + operator contactenate with true");
+    
+    console.log(true + "5");    
+    
+
+    console.log("False = 0 so 0+5 = 5");
+    
+    console.log(false + 5);
+
+    console.log("40 is convert into a number , multiplication works");
+    
+
+    console.log("20" * 2);
+
+    console.log('It convert into NaN = Not A Number and hello cannot be converted');
+    
+
+    console.log("Hello" - 1);
+        
+        
+        
+    </script>
+
+</body>
+</html>
